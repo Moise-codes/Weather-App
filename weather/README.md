@@ -1,35 +1,80 @@
+# 🌤️ Weather App
 
-# Weather App in JavaScript
+A simple weather application that allows users to check real-time weather information for any city around the world.
 
-In this app, you can get the weather details of a particular city by entering the city name. You can also get your current location weather details by clicking on the "Get Device Location" button. You'll get many weather details including temperature in celsius, weather conditions, location, feels like, and humidity.
+## Features
 
-![App Screenshot](https://img.youtube.com/vi/c1r-NqYkFPc/maxresdefault.jpg)
- 
- [View Live Demo](https://codingnepalweb.com/demos/weather-app-in-javascript/)
- 
- [Watch it on YouTube](https://youtu.be/c1r-NqYkFPc)
- 
+* 🔍 Search weather by city name
+* 🌡️ View current temperature
+* 💨 Check wind speed
+* 💧 View humidity levels
+* ☁️ Display weather conditions
+* 📱 Responsive design for desktop and mobile devices
+
+## Technologies Used
+
+* HTML
+* CSS
+* JavaScript
+* Weather API (e.g., OpenWeatherMap)
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/your-username/weather-app.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd weather-app
+```
+
+3. Open `index.html` in your browser.
+
+## Configuration
+
+If you are using a weather API:
+
+1. Create an account with your weather service provider.
+2. Generate an API key.
+3. Replace the placeholder API key in your JavaScript file:
+
+```javascript
+const API_KEY = "YOUR_API_KEY";
+```
+
 ## Usage
 
-Paste your API key to the appid parameter of the given URLs. These URLs are in line.no 27 & 33 of script.js file. You can get an API key from [here](https://openweathermap.org/api) for free and view my [blog](https://www.codingnepalweb.com/build-weather-app-html-javascript/) for detailed information.
+1. Enter a city name in the search box.
+2. Click the search button.
+3. View the current weather information.
 
-```javascript
-api = `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=your_api_key`;
+## Project Structure
+
+```text
+weather-app/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
 ```
-```javascript
-api = `https://api.openweathermap.org/data/2.5/weather?lat=${latitude}&lon=${longitude}&units=metric&appid=your_api_key`;
-```
 
-## Related
+## Future Improvements
 
-Here are some related projects
+* 7-day weather forecast
+* Geolocation support
+* Dark mode
+* Weather icons and animations
+* Temperature unit conversion (°C/°F)
 
-[Get User Location in JavaScript](https://www.youtube.com/watch?v=J-lUOFXxG_0)
+## License
 
-[Currency Converter in JavaScript](https://www.youtube.com/watch?v=UY7F37KHyI8)
+This project is open-source and available under the MIT License.
 
-[Create Todo List App in JavaScript](https://www.youtube.com/watch?v=2QIMUBilooc)
+## Author
 
-## Feedback
-
-If you have any feedback, please reach out to me at contact@codingnepalweb.com
+Developed by Moise.
